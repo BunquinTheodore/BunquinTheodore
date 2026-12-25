@@ -1,5 +1,5 @@
 <h1 align="center">Theodore Bunquin</h1>
-<h3 align="center"> CEO of Theoraux | AI Software Engineer</h3>
+<h3 align="center"> CEO of <a href="https://theoraux.com">Theoraux</a> | AI Software Engineer</h3>
 
 <p align="center">
   <a href="mailto:bunquintheodore@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -136,6 +136,16 @@ I thrive at the intersection of technical depth and empathetic design, ensuring 
 
 ---
 
+### 🚀 Client Work at Theoraux
+
+Selected websites from my software studio. See the full portfolio at **[theoraux.com](https://theoraux.com)**.
+
+- **[Sacred Heart School, Ateneo de Cebu Alumni Association](https://theoraux.com/portfolio/shsadc)**: community and fundraising hub for events, scholarship campaigns, and donor giving
+- **[Core+ Manila](https://theoraux.com/portfolio/corepluus)**: cinematic pre-launch site for a longevity and wellness destination in Rockwell, Makati
+- **[Pilotos Grounds](https://theoraux.com/portfolio/pilotos-grounds)**: multi-page website with quote requests for a Batangas City coffee brand and mobile espresso cart
+
+---
+
 ### 🎓 Education
 
 **Bachelor of Science in Computer Science** | The National Engineering University | Batangas State University
@@ -154,8 +164,12 @@ June 2027 · GWA: 1.2/1.0 · Batangas City, Alangilan
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats-fawn-three-35.vercel.app/api?username=BunquinTheodore&show_icons=true&theme=radical&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats-fawn-three-35.vercel.app/api/top-langs/?username=BunquinTheodore&layout=compact&theme=radical&hide_border=true" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=BunquinTheodore&theme=radical" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=BunquinTheodore&theme=radical" alt="Top languages by repository" />
+</p>
+
+<p align="center">
+  <img height="165" src="https://streak-stats.demolab.com?user=BunquinTheodore&theme=radical&hide_border=true" alt="GitHub contribution streak" />
 </p>
 
 ---
