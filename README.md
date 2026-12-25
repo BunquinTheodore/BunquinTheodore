@@ -155,7 +155,7 @@ June 2027 · GWA: 1.2/1.0 · Batangas City, Alangilan
 
 ### 📜 Certifications
 
-- AWS Certified Cloud Practitioner *(In Progress, Expected Sep 2026)*
+- AWS Certified Cloud Practitioner
 - AWS Certified Solutions Architect - Associate *(In Progress, 2026)*
 - Google Cloud Professional Cloud Architect *(In Progress, 2027)*
 
