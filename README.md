@@ -4,7 +4,7 @@
 <p align="center">
   <a href="mailto:bunquintheodore@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
   <a href="https://www.linkedin.com/in/theodore-bunquin-4150ba255/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://portfolio-amber-two-erjw2fe5jr.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+  <a href="https://theoraux.com/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" /></a>
   <a href="https://www.facebook.com/theodore.bunquin.7"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" /></a>
   <a href="https://www.instagram.com/theodorebunquin/"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
@@ -49,24 +49,46 @@ I thrive at the intersection of technical depth and empathetic design, ensuring 
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white)
 ![Stripe](https://img.shields.io/badge/Stripe-%23626CD9.svg?style=for-the-badge&logo=stripe&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React Native](https://img.shields.io/badge/React_Native-20232A?style=for-the-badge&logo=react&logoColor=white)
+![Expo](https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white)
+![TensorFlow Lite](https://img.shields.io/badge/TensorFlow_Lite-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logoColor=white)
+![PayMongo](https://img.shields.io/badge/PayMongo-00A862?style=for-the-badge&logoColor=white)
 
 ---
 
 ### 🏆 Key Achievements
 
-- Generated **6-figure monthly revenue** through automation systems deployed across multiple platforms
+- Won **₱100K at the eGov National Hackathon** (among the top 5), building an agentic AI platform for government services
 - **Top 10 Finalist**: Philippine Junior Data Science Challenge (2025), competing against 500+ participants nationwide
-- **Project Lead** on 4 hackathon projects (Naga App, Kadakareer x HomeCredit, AI Vibe Competition), with 2 advancing to finals
+- Generated **6-figure monthly revenue** through automation systems deployed across multiple client platforms
+- **Led 4 hackathon teams** (Naga App, Kadakareer x HomeCredit, AI Vibe Competition), with 2 advancing to finals
 - Built and deployed **10+ production applications** serving real users across health, fintech, and delivery sectors
-- Achieved a **1.3/1.0 GWA** while freelancing and leading multiple concurrent development projects
+- Maintained a **1.2/1.0 GWA** while freelancing and leading multiple concurrent development projects
 
 ---
 
 ### 💼 Professional Experience
 
-**Lead Developer & Automation Engineer** | Bluemoon Automation (Multi-Platform System) · 2025 - Present
-- Built and deployed automation infrastructure generating 6-figure monthly revenue across client café operations
-- Reduced manual administrative time by 75% through role-based dashboards
+**Founding Engineer** | [PocketDevs](https://www.linkedin.com/company/pocketdevs) (Custom Software Solutions) · February 2026 - Present
+- Developed No. 1 paid apps on iOS and Android globally, reaching 100k users with a 4.7 rating from 242 verified reviews
+- Revamped Shopify storefronts, lifting click-through by 35% and conversion by 20% within 3 months
+- Implemented a CMS for 100% no-code management, cutting turnaround from 3 days to under 2 hours
+
+**Software Engineer** | [GN Ventures](https://www.facebook.com/GNVenturesOfficial) (Web3 Venture Ecosystem) · August 2026 - Present
+- Delivered 6 distinct products for a Web3 startup ecosystem, built with Next.js, Supabase, and CMS tooling
+- Built GN Media, a platform with automated RSS aggregation that sources updates every 20 minutes
+- Developed GN Academy, a platform for enrollment and certification of Web3 and blockchain learners
+- Engineered GN Mazal, a trading community with encrypted integration for secure crypto transactions
+
+**Automation Engineer** | [Bluemoon Philippines](https://www.facebook.com/bluemoonphofficial) (Food & Beverage) · July 2025 - 2026
+- Reduced manual administrative time by 75% through role-based dashboards and automated reporting
+- Automated management, inventory tracking, and payroll, replacing manual workflows
+- Designed a role-based system (Owner, Manager, Employee) with tailored dashboards for each role
+- Deployed an application automating operations, generating 6-figure MRR
 - Stack: Node.js, Firebase, Vercel, RESTful APIs
 
 **Project Leader & Flutter Developer** | SpartaHub (Hyperlocal Delivery Platform) · 2025 - 2026
@@ -84,6 +106,16 @@ I thrive at the intersection of technical depth and empathetic design, ensuring 
 ---
 
 ### 🌟 Highlight Projects
+
+**[Tarsi: Personal Finance Companion](https://play.google.com/store/apps/details?id=com.tarsi.app&hl=en)** · Software Engineer, PocketDevs | 2026 - Present
+- Co-engineered the #1 Finance app globally on iOS and Android, generating ₱800K+ revenue with a 4.6/5 rating
+- Grew an 8.3K active community that drove the product roadmap, with users proposing features and flagging bugs daily
+- Owned the app end to end, shipping features and account management, with 256 reviews and 1,000+ users
+
+**[Kabi: Specialized Gym Bro](https://play.google.com/store/apps/details?id=com.kabigym.app&hl=en)** · Software Engineer, Huawei | 2026 - Present
+- Partnered with Huawei on native wearable integration, syncing workouts and data directly to Huawei Watch
+- Shipped the #1 Fitness app on iOS and Android across 6 countries, owning architecture and mobile deployment
+- Built on-device AI food recognition with TensorFlow Lite for instant food logging
 
 **ALERTO: Disaster Early Warning System** · Project Lead, Team Vibe Coders | Philippine Junior Data Science Challenge, 2025
 - Led a 5-person team to a Top 10 finish among 500+ participants nationwide
@@ -107,7 +139,7 @@ I thrive at the intersection of technical depth and empathetic design, ensuring 
 ### 🎓 Education
 
 **Bachelor of Science in Computer Science** | The National Engineering University | Batangas State University
-June 2027 · GWA: 1.3/1.0 · Batangas City, Alangilan
+June 2027 · GWA: 1.2/1.0 · Batangas City, Alangilan
 
 ---
 
